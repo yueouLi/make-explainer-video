@@ -1,0 +1,13 @@
+interface:
+  display_name: 动画讲解视频工坊
+  short_description: 把一个问题、业务流程或技术概念做成带中文旁白、三维动画和同步字幕的讲解视频
+  default_prompt: 用 $make-explainer-video 做一支三分钟中文讲解视频，从一个实际案例讲清业务本体如何帮助智能体找对证据。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10
+skia-python==144.0.post2
+av==19.1.0
+sherpa-onnx==1.12.40
+pypinyin>=0.50,<1
